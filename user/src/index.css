@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+.wf-link-btn{
+  width:100%;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:9px 10px;
+  border-radius:9px;
+  color:rgba(255,255,255,0.42);
+  background:transparent;
+  border:none;
+  cursor:pointer;
+  font-size:13.5px;
+  font-weight:500;
+  transition:all .25s ease;
+  text-align:left;
+}
+
+.wf-link-btn:hover{
+  color:#fff;
+  background:rgba(196,30,58,0.12);
+  padding-left:16px;
+}
+body.light {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+body.dark {
+  background: #0f172a;
+  color: #f8fafc;
+}
+body.light {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --subtext: #64748b;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #f8fafc;
+  --subtext: #cbd5e1;
+}
